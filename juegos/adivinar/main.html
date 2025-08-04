@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el Número</title>
+    ñ<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h2>Adivina el Número</h2>
+        <p class="game-description">Intenta adivinar el número secreto entre 1 y 100</p>
+        
+        <div class="input-group">
+            <input type="number" id="guessInput" class="guess-input" min="1" max="100" placeholder="Ingresa tu número">
+            <div class="range-info">
+                <span>1</span>
+                <span>100</span>
+            </div>
+        </div>
+        
+        <div class="button-group">
+            <button id="checkGuess" class="game-btn guess-btn">Adivinar</button>
+            <button id="startAdivina" class="game-btn reset-btn">Reiniciar</button>
+        </div>
+        
+        <div id="adivina-result" class="game-result hint">
+            Ingresa un número y haz clic en "Adivinar"
+        </div>
+        
+        <div class="attempts-counter">
+            Intentos: <span id="attempts">0</span>
+        </div>
+    </div>
+
+<script src="./adivina.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Preguntas</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <h2>Quiz de Preguntas</h2>
+        
+        <div class="question-container">
+            <div id="qa-question">Cargando pregunta...</div>
+        </div>
+        
+        <div class="answer-container">
+            <input type="text" id="qa-answer" class="qa-input" placeholder="Escribe tu respuesta aquí..." autocomplete="off">
+            <div class="hint">Las mayúsculas no importan, pero la ortografía sí</div>
+        </div>
+        
+        <div class="button-group">
+            <button id="checkQA" class="game-btn submit-btn">Verificar Respuesta</button>
+            <button id="startQA" class="game-btn next-btn">Siguiente Pregunta</button>
+        </div>
+        
+        <div id="qa-result" class="result-container">
+            Responde para ver el resultado
+        </div>
+        
+        <div class="score-container">
+            <div class="score-box">Correctas: <span class="correct-answers" id="correct-count">0</span></div>
+            <div class="score-box">Incorrectas: <span class="incorrect-answers" id="incorrect-count">0</span></div>
+        </div>
+    </div>
+
+<script src="./QA.js"></script>
+</body>
+</html>
